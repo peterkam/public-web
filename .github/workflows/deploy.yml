@@ -1,0 +1,37 @@
+name: Deploy Static Web App
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+          cache-dependency-path: |
+            package-lock.json
+            api/package-lock.json
+      - name: Build and verify
+        run: |
+          npm ci
+          npm run check
+          npm --prefix api ci
+          npm --prefix api test
+      - name: Deploy frontend and managed API
+        uses: Azure/static-web-apps-deploy@v1
+        with:
+          azure_static_web_apps_api_token: ${{ secrets.SWA_DEPLOYMENT_TOKEN }}
+          repo_token: ${{ secrets.GITHUB_TOKEN }}
+          action: upload
+          app_location: dist/peterkam-web/browser
+          api_location: api
+          output_location: ''
+          skip_app_build: true
+          api_build_command: npm run build
