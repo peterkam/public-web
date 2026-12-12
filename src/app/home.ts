@@ -10,7 +10,6 @@ import { profile } from './profile';
       <img [src]="profile.portrait" alt="" width="490" height="331" fetchpriority="high" />
     </div>
     <div class="hero-content">
-      <p class="hero-intro">{{ profile.heroIntro }}</p>
       <div class="hero-bottom">
         <aside class="hero-contact" aria-label="Kontaktoplysninger">
           <span class="status-dot" aria-hidden="true"></span>
