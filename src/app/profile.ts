@@ -4,6 +4,9 @@ export const profile = {
   headline: 'Applikationsarkitekt hos ATP',
   description:
     'IT-specialist og softwareudvikler med erfaring fra IBM (2000–2018) og ATP (siden 2018). Jeg har arbejdet med internationale softwareprojekter og løsninger for blandt andre Novo Nordisk og Container Centralen. Min erfaring spænder over C/C++, .NET, Java, webudvikling samt cloud-, IoT- og mobilapplikationer.',
+  heroIntro: 'Software udvikler',
+  heroLead: 'Jeg udvikler moderne',
+  heroAccent: 'digitale oplevelser.',
   portrait: '/images/peterkam.png',
   portraitAlt: 'Peter Kam',
   email: 'peter@peterkam.dk',
@@ -41,7 +44,8 @@ export const profile = {
         role: 'Advisory IT Specialist',
         company: 'IBM',
         period: 'August 2006 – september 2011',
-        description: 'Softwareudvikling og vedligeholdelse af webapplikationer for AP Møller/Mærsk og Københavns Kommune.',
+        description:
+          'Softwareudvikling og vedligeholdelse af webapplikationer for AP Møller/Mærsk og Københavns Kommune.',
       },
       {
         role: 'IT Specialist',
