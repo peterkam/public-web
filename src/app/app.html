@@ -1,0 +1,54 @@
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <nav class="container navbar navbar-expand-md py-4" aria-label="Main navigation">
+    <a
+      class="navbar-brand d-flex align-items-center gap-3"
+      routerLink="/"
+      (click)="menuOpen.set(false)"
+    >
+    </a>
+    <button
+      class="navbar-toggler"
+      type="button"
+      (click)="menuOpen.set(!menuOpen())"
+      [attr.aria-expanded]="menuOpen()"
+      aria-controls="site-navigation"
+      aria-label="Toggle navigation"
+    >
+      <i class="bi bi-list" aria-hidden="true"></i>
+    </button>
+    <div
+      id="site-navigation"
+      class="collapse navbar-collapse justify-content-end"
+      [class.show]="menuOpen()"
+    >
+      <ul class="navbar-nav gap-md-4">
+        <li class="nav-item">
+          <a
+            class="nav-link"
+            routerLink="/"
+            routerLinkActive="active"
+            ariaCurrentWhenActive="page"
+            [routerLinkActiveOptions]="{ exact: true }"
+            (click)="menuOpen.set(false)"
+            >Peterkam</a
+          >
+        </li>
+        <li class="nav-item">
+          <a
+            class="nav-link"
+            routerLink="/resume"
+            routerLinkActive="active"
+            ariaCurrentWhenActive="page"
+            (click)="menuOpen.set(false)"
+            >Resumé
+          </a>
+        </li>
+      </ul>
+    </div>
+  </nav>
+</header>
+<main id="main" tabindex="-1"><router-outlet /></main>
+<footer class="container site-footer gap-3 text-center">
+  <span>© {{ year }} {{ profile.name }}</span>
+</footer>

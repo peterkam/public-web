@@ -1,0 +1,233 @@
+/* Bootstrap and Bootstrap Icons are loaded locally through angular.json. */
+:root {
+  --ink: #25342f;
+  --paper: #f6f5ef;
+  --accent: #456b52;
+  --line: #d9ddd3;
+}
+body {
+  background: var(--paper);
+  color: var(--ink);
+  font-family: 'Segoe UI', system-ui, sans-serif;
+}
+a {
+  color: inherit;
+}
+.container {
+  max-width: 1120px;
+}
+.site-header {
+  border-bottom: 1px solid var(--line);
+}
+.navbar-brand {
+  font-weight: 650;
+  font-size: 1.15rem;
+  color: var(--ink);
+}
+.brand-mark {
+  display: grid;
+  place-items: center;
+  width: 42px;
+  height: 42px;
+  background: var(--ink);
+  color: var(--paper);
+  border-radius: 50%;
+  font-size: 0.85rem;
+}
+.brand-dot,
+.accent-text {
+  color: var(--accent);
+}
+.nav-link {
+  color: #59655c;
+}
+.nav-link.active {
+  color: var(--ink);
+  text-decoration: underline;
+  text-underline-offset: 8px;
+}
+.home-section,
+.resume-section {
+  padding-top: 72px;
+  padding-bottom: 72px;
+}
+.eyebrow {
+  font-size: 0.73rem;
+  letter-spacing: 0.15em;
+  font-weight: 650;
+  color: #56665b;
+  margin-bottom: 24px;
+}
+.small-dot {
+  display: inline-block;
+  width: 7px;
+  height: 7px;
+  background: var(--accent);
+  border-radius: 50%;
+  margin-right: 9px;
+}
+h1 {
+  font-size: clamp(3rem, 7.5vw, 6rem);
+  letter-spacing: -0.065em;
+  line-height: 1.03;
+  font-weight: 550;
+  margin: 0;
+}
+h2 {
+  font-size: 1.7rem;
+  letter-spacing: -0.035em;
+}
+h3 {
+  font-size: 1.3rem;
+}
+.intro-note {
+  font-size: 1.2rem;
+  color: #626e65;
+  line-height: 1.6;
+}
+.text-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 24px;
+  text-decoration: none;
+  border-bottom: 1px solid var(--ink);
+  padding-bottom: 8px;
+}
+.text-link:hover {
+  color: var(--accent);
+}
+.portrait-frame {
+  position: relative;
+  margin: 0;
+  border-radius: 12px;
+  overflow: hidden;
+  background: #dde4d8;
+}
+.portrait-frame img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 2;
+  object-fit: cover;
+}
+.portrait-frame figcaption {
+  position: absolute;
+  bottom: 20px;
+  left: 24px;
+  display: flex;
+  gap: 8px;
+  background: var(--paper);
+  padding: 8px 16px;
+  border-radius: 30px;
+  font-size: 0.85rem;
+}
+.about-section {
+  padding-top: 56px;
+}
+.bio {
+  font-size: 1.2rem;
+  line-height: 1.8;
+  color: #59665d;
+  max-width: 720px;
+}
+.btn-dark {
+  --bs-btn-bg: var(--ink);
+  --bs-btn-border-color: var(--ink);
+  --bs-btn-hover-bg: var(--accent);
+  --bs-btn-hover-border-color: var(--accent);
+}
+.site-footer {
+  border-top: 1px solid var(--line);
+  padding-top: 26px;
+  padding-bottom: 26px;
+  font-size: 0.82rem;
+  color: #626e65;
+}
+.resume-block {
+  border-top: 1px solid var(--line);
+  padding-top: 36px;
+  padding-bottom: 36px;
+}
+.resume-block h2 {
+  font-size: 1.25rem;
+}
+.resume-entry + .resume-entry {
+  margin-top: 32px;
+}
+.resume-entry .eyebrow {
+  margin-bottom: 12px;
+}
+.empty-state {
+  color: #626e65;
+  margin: 0;
+}
+.skill-badge {
+  padding: 8px 18px;
+  background: #e4e9df;
+  border-radius: 30px;
+}
+.skip-link {
+  position: fixed;
+  top: -100px;
+  left: 12px;
+  z-index: 1000;
+  background: var(--ink);
+  color: white;
+  padding: 12px;
+}
+.skip-link:focus {
+  top: 12px;
+}
+:focus-visible {
+  outline: 3px solid #658258;
+  outline-offset: 4px;
+}
+@media (max-width: 767px) {
+  .container {
+    padding-left: 24px;
+    padding-right: 24px;
+  }
+  .home-section,
+  .resume-section {
+    padding-top: 40px;
+    padding-bottom: 40px;
+  }
+  .portrait-frame img {
+    aspect-ratio: 1.25;
+  }
+  .about-section {
+    padding-top: 32px;
+  }
+  .navbar-nav {
+    padding-top: 16px;
+  }
+}
+@media print {
+  body {
+    background: white;
+    color: black;
+  }
+  .site-header,
+  .site-footer,
+  .print-hide,
+  .skip-link {
+    display: none !important;
+  }
+  .resume-section {
+    padding: 0;
+  }
+  h1 {
+    font-size: 36pt;
+  }
+  .resume-block {
+    break-inside: avoid;
+  }
+  .col-md-4 {
+    width: 33%;
+  }
+  .col-md-8 {
+    width: 67%;
+  }
+  .skill-badge {
+    border: 1px solid #aaa;
+  }
+}
