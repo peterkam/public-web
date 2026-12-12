@@ -117,14 +117,6 @@ a {
   justify-content: flex-end;
   padding: 150px clamp(24px, 4.1vw, 72px) clamp(34px, 4.5vw, 68px);
 }
-.hero-intro {
-  align-self: flex-end;
-  max-width: 520px;
-  margin: 0 0 clamp(150px, 20vh, 240px);
-  color: rgba(239, 245, 240, 0.86);
-  font-size: clamp(1rem, 1.45vw, 1.3rem);
-  line-height: 1.65;
-}
 .hero-bottom {
   display: grid;
   grid-template-columns: 220px minmax(0, 1fr);
@@ -387,12 +379,6 @@ h3 {
   }
   .hero-content {
     padding: 120px 24px 28px;
-  }
-  .hero-intro {
-    align-self: flex-start;
-    margin: auto 0 90px;
-    max-width: 310px;
-    font-size: 1rem;
   }
   .hero-bottom {
     display: flex;
