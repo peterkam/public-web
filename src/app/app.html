@@ -1,11 +1,8 @@
 <a class="skip-link" href="#main">Skip to content</a>
 <header class="site-header">
-  <nav class="container navbar navbar-expand-md py-4" aria-label="Main navigation">
-    <a
-      class="navbar-brand d-flex align-items-center gap-3"
-      routerLink="/"
-      (click)="menuOpen.set(false)"
-    >
+  <nav class="container-fluid navbar navbar-expand-md" aria-label="Hovednavigation">
+    <a class="navbar-brand" routerLink="/" (click)="menuOpen.set(false)">
+      {{ profile.name }}<span class="brand-accent">.</span>
     </a>
     <button
       class="navbar-toggler"
@@ -13,7 +10,7 @@
       (click)="menuOpen.set(!menuOpen())"
       [attr.aria-expanded]="menuOpen()"
       aria-controls="site-navigation"
-      aria-label="Toggle navigation"
+      aria-label="Åbn navigation"
     >
       <i class="bi bi-list" aria-hidden="true"></i>
     </button>
@@ -31,7 +28,7 @@
             ariaCurrentWhenActive="page"
             [routerLinkActiveOptions]="{ exact: true }"
             (click)="menuOpen.set(false)"
-            >Peterkam</a
+            >Forside</a
           >
         </li>
         <li class="nav-item">
@@ -49,6 +46,6 @@
   </nav>
 </header>
 <main id="main" tabindex="-1"><router-outlet /></main>
-<footer class="container site-footer gap-3 text-center">
+<footer class="site-footer">
   <span>© {{ year }} {{ profile.name }}</span>
 </footer>
