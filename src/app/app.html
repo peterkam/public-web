@@ -1,9 +1,6 @@
 <a class="skip-link" href="#main">Skip to content</a>
 <header class="site-header">
   <nav class="container-fluid navbar navbar-expand-md" aria-label="Hovednavigation">
-    <a class="navbar-brand" routerLink="/" (click)="menuOpen.set(false)">
-      {{ profile.name }}<span class="brand-accent">.</span>
-    </a>
     <button
       class="navbar-toggler"
       type="button"
@@ -46,6 +43,3 @@
   </nav>
 </header>
 <main id="main" tabindex="-1"><router-outlet /></main>
-<footer class="site-footer">
-  <span>© {{ year }} {{ profile.name }}</span>
-</footer>
