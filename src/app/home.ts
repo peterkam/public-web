@@ -11,8 +11,11 @@ import { profile } from './profile';
     </div>
     <div class="hero-content">
       <div class="hero-bottom">
+        <div class="hero-identity">
+          <h1 id="home-title">{{ profile.name }}</h1>
+          <p class="hero-caption">{{ profile.heroCaption }}</p>
+        </div>
         <aside class="hero-contact" aria-label="Kontaktoplysninger">
-          <span class="status-dot" aria-hidden="true"></span>
           @if (profile.email) {
             <a [href]="'mailto:' + profile.email">
               <i class="bi bi-envelope" aria-hidden="true"></i>{{ profile.email }}
@@ -22,9 +25,6 @@ import { profile } from './profile';
             <i class="bi bi-file-earmark-person" aria-hidden="true"></i>Læs mit resumé
           </a>
         </aside>
-        <h1 id="home-title">
-          {{ profile.heroLead }} <strong>{{ profile.heroAccent }}</strong>
-        </h1>
       </div>
     </div>
     <span class="hero-index" aria-hidden="true">01</span>
